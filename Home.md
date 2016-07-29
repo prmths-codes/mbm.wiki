@@ -1,5 +1,23 @@
 Welcome to the mbm wiki!
 
+### Install
+
+Add to your screen Config 
+
+/etc/screenrc
+
+> logfile /var/log/screenlog/%S.log
+
+> deflog on
+
+***
+
+> mkdir -p /var/log/screenlog
+
+> chmod 777 /var/log/screenlog
+
+
+
 ### How is the script looking in action?
 ![](http://imageshack.com/a/img924/2461/JH5RZQ.png)
 
@@ -12,3 +30,4 @@ Welcome to the mbm wiki!
   * PokemonGo-Bot/configs/config_02
   * [...]
   * PokemonGo-Bot/configs/config_99
+***
