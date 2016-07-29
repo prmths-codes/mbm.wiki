@@ -2,6 +2,12 @@ Welcome to the mbm wiki!
 
 ### Install
 
+* Install the mbm and change the directory to the install folder
+* Check the config.example & change the variables to your linking (if you must..)
+* Copy the config.example to an actual config:
+
+> cp config.example config
+
 Add to your screen Config /etc/screenrc
 
 > logfile /var/log/screenlog/%S.log
@@ -16,6 +22,9 @@ Execute:
 
 > chmod 777 /var/log/screenlog
 
+***
+
+Short Script 
 
 
 ### How is the script looking in action?
