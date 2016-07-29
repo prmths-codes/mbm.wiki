@@ -2,15 +2,15 @@ Welcome to the mbm wiki!
 
 ### Install
 
-Add to your screen Config 
-
-/etc/screenrc
+Add to your screen Config /etc/screenrc
 
 > logfile /var/log/screenlog/%S.log
 
 > deflog on
 
 ***
+
+Execute:
 
 > mkdir -p /var/log/screenlog
 
