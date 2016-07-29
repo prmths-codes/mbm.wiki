@@ -1,5 +1,8 @@
 Welcome to the mbm wiki!
 
+### How is the script looking in action?
+![Shell Screenshot](http://imageshack.com/a/img921/8421/pzumbd.png)
+
 ### Assumptions the script has:
 
 * The PoGo Usernames ending with @gmail.com
