@@ -50,6 +50,12 @@ Thats the most easy part:
 
 ***
 
+### Restart the script
+
+> ./mbm.sh restart
+
+***
+
 ### How is the script looking in action?
 ![](http://imageshack.com/a/img924/2461/JH5RZQ.png)
 
