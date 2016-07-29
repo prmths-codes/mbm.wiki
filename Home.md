@@ -34,13 +34,19 @@ Execute:
 
 > chmod 777 /var/log/screenlog
 
-> sh install.sh
+> ./mbm.sh install
 
 ### Run the script
 
 Thats the most easy part:
 
-> sh mbm.sh
+> ./mbm.sh
+
+***
+
+### Stop the script
+
+> ./mbm.sh stop
 
 ***
 
